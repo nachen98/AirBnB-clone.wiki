@@ -1,32 +1,42 @@
+```
 store = {
   session: {},
   spots: {
     allSpots: {
       [spotId]: {
-        spotData
-      }
+        spotData,
+      },
     },
     singleSpot: {
       spotData,
       SpotImages: [imagesData],
       Owner: {
-        ownerData
-      }
-    }
+        ownerData,
+      },
+    },
   },
-  bookings: {
+  reviews: {
+    spot: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        ReviewImages: [imagesData],
+      },
+    },
     user: {
-      [bookingId]: {
-        bookingData,
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
         Spot: {
           spotData,
-        }
-      }
+        },
+        ReviewImages: [imagesData],
+      },
     },
-    spot: {
-      [bookingId]: {
-        bookingData
-      }
-    }
-  }
+  },
 };
+```
