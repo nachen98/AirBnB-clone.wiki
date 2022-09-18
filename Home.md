@@ -1,5 +1,5 @@
 # Welcome to the AirBnB-clone wiki!
-## API Documentation
+## [API Documentation](https://github.com/nachen98/AirBnB-clone/wiki/API-Documentation)
 ### API routes used to interact with the database.
 ## Database Schema
 ### Schema of the SQlite3 database.
