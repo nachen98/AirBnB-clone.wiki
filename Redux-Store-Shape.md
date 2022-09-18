@@ -3,38 +3,30 @@ store = {
   spots: {
     allSpots: {
       [spotId]: {
-        spotData,
-      },
+        spotData
+      }
     },
     singleSpot: {
       spotData,
       SpotImages: [imagesData],
       Owner: {
-        ownerData,
-      },
-    },
+        ownerData
+      }
+    }
   },
-  reviews: {
-    spot: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
-        },
-        ReviewImages: [imagesData],
-      },
-    },
+  bookings: {
     user: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
-        },
+      [bookingId]: {
+        bookingData,
         Spot: {
           spotData,
-        },
-        ReviewImages: [imagesData],
-      },
+        }
+      }
     },
-  },
+    spot: {
+      [bookingId]: {
+        bookingData
+      }
+    }
+  }
 };
