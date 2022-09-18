@@ -9,7 +9,7 @@ Schema of the SQlite3 database.
 ## [Features List](https://github.com/nachen98/AirBnB-clone/wiki/Features-List)
 Details on the app features.
 
-## Redux Store Shape
+## [Redux Store Shape](https://github.com/nachen98/AirBnB-clone/wiki/Redux-Store-Shape)
 Pseudo code for the Redux store state.
 
 
