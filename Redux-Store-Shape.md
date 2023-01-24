@@ -38,5 +38,21 @@ store = {
       },
     },
   },
+  bookings:{
+    spot: {
+      [bookingId]: {
+           bookingData,
+           User: {
+             userData,
+           },
+    user: {
+      [bookingId]: {
+          bookingData,
+          Spot: {
+            spotData,
+          }
+        }
+      }
+    }
 };
 ```
